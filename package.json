@@ -1,0 +1,32 @@
+{
+    "name": "disgn-patterns",
+    "version": "1.0.0",
+    "main": "dist/app.js",
+    "engines": {
+        "node": ">=22.18.0"
+    },
+    "scripts": {
+        "dev": "node --watch -r ts-node/register src/app.ts",
+        "build": "rimraf ./dist && tsc",
+        "start": "node dist/app.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "devDependencies": {
+        "@types/cors": "^2.8.19",
+        "@types/express": "^5.0.6",
+        "@types/node": "^24.3.0",
+        "rimraf": "^6.0.1",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.9.2"
+    },
+    "dependencies": {
+        "cors": "^2.8.6",
+        "dotenv": "^17.2.1",
+        "env-var": "^7.5.0",
+        "express": "^5.2.1",
+        "mongoose": "^9.3.0"
+    }
+}
