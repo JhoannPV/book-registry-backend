@@ -31,9 +31,7 @@ export class BookController {
     getBooks = (req: Request, res: Response) => {
         const { category } = req.params;
         new GetBooks(this.bookRepository).getBooks(category as string)
-            .then((books) => res.status(200).json({
-                books,
-            }))
+            .then((books) => res.status(200).json(books))
             .catch((error) => this.handleError(error, res));
     }
 }
